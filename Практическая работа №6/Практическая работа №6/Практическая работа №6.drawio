@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net" modified="2026-12-09T12:00:00.000Z" agent="Draw.io" version="24.0.0">
+  <diagram id="page-symbols" name="1. Набор элементов ГОСТ 19.701-90">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="s1" value="Процесс" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="60" y="80" width="120" height="80" as="geometry"/></mxCell>
+        <mxCell id="s2" value="Предопределённый процесс" style="shape=process;backgroundOutline=1;size=0.15;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="230" y="80" width="120" height="80" as="geometry"/></mxCell>
+        <mxCell id="s3" value="Данные" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="400" y="80" width="120" height="80" as="geometry"/></mxCell>
+        <mxCell id="s4" value="Документ" style="shape=document;boundedLbl=1;backgroundOutline=1;size=0.25;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="570" y="80" width="120" height="80" as="geometry"/></mxCell>
+        <mxCell id="s5" value="Решение" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="60" y="220" width="120" height="80" as="geometry"/></mxCell>
+        <mxCell id="s6" value="Подготовка" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=20;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="230" y="220" width="120" height="80" as="geometry"/></mxCell>
+        <mxCell id="s7" value="Терминатор" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="400" y="240" width="120" height="40" as="geometry"/></mxCell>
+        <mxCell id="s8" value="Комментарий" style="shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="570" y="220" width="120" height="80" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-total" name="2. Схема CalculateOrderTotal">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t1" value="Начало" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="40" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="t2" value="Ввод: order" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="130" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="t3" value="subtotal = order.Items.Sum(i =&amp;gt; i.Quantity * i.UnitPrice)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="270" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="t4" value="discount = CalculateDiscount(order.Customer, subtotal)" style="shape=process;backgroundOutline=1;size=0.12;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="410" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="t5" value="total = subtotal - discount" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="550" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="t6" value="Возврат: total" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="690" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="t7" value="Конец" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="340" y="830" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="te1" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="t1" target="t2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te2" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="t2" target="t3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te3" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="t3" target="t4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te4" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="t4" target="t5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te5" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="t5" target="t6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te6" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="t6" target="t7"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-discount" name="3. Схема CalculateDiscount">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="d1" value="Начало" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="30" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="d2" value="Ввод: customer, subtotal" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="110" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d3" value="IsPremium &amp;amp;&amp;amp; subtotal &amp;gt; 1000" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="250" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d4" value="discount = subtotal * 0.1m" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="420" y="300" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d5" value="!IsNullOrEmpty(PromoCode)" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="420" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d6" value="discount = ApplyPromoCode(PromoCode, subtotal)" style="shape=process;backgroundOutline=1;size=0.12;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="420" y="470" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d7" value="discount = 0" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="590" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d8" value="Возврат: discount" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="760" width="150" height="100" as="geometry"/></mxCell>
+        <mxCell id="d9" value="Конец" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="160" y="900" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="de1" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="d1" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de2" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="d2" target="d3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de3" value="Нет" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="d3" target="d5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de4" value="Да" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="d3" target="d4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de5" value="Нет" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="d5" target="d7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de6" value="Да" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="d5" target="d6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de7" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="d7" target="d8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de8" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="d8" target="d9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de9" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="d6" target="d8"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="495" y="730"/><mxPoint x="235" y="730"/></Array></mxGeometry></mxCell>
+        <mxCell id="de10" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="d4" target="d8"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="620" y="350"/><mxPoint x="620" y="710"/><mxPoint x="235" y="710"/></Array></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-idef0-a0" name="4. IDEF0 A-0">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="a0" value="Провести модульное тестирование и оформить отчёт&#xa;&#xa;A0" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="380" y="280" width="280" height="150" as="geometry"/></mxCell>
+        <mxCell id="i1" value="Исходный код проверяемого модуля" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="80" y="315" as="sourcePoint"/><mxPoint x="380" y="315" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="i2" value="Список проверяемых задач" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="80" y="355" as="sourcePoint"/><mxPoint x="380" y="355" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="i3" value="Шаблон отчёта" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="80" y="395" as="sourcePoint"/><mxPoint x="380" y="395" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="c1" value="Требования к оформлению" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="460" y="100" as="sourcePoint"/><mxPoint x="460" y="280" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="c2" value="Методика модульного тестирования" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="580" y="100" as="sourcePoint"/><mxPoint x="580" y="280" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="o1" value="Краткий отчёт для преподавателя" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="960" y="330" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="o2" value="Проект модульных тестов xUnit" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="960" y="385" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="m1" value="Студент" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="430" y="600" as="sourcePoint"/><mxPoint x="430" y="430" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="m2" value="Среда разработки и xUnit" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="520" y="600" as="sourcePoint"/><mxPoint x="520" y="430" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="m3" value="Текстовый редактор" style="endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" target="a0"><mxGeometry relative="1" as="geometry"><mxPoint x="610" y="600" as="sourcePoint"/><mxPoint x="610" y="430" as="targetPoint"/></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-idef0-decomp" name="5. IDEF0 A0">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="b1" value="Проанализировать модуль и задачи&#xa;A1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="140" y="140" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="b2" value="Разработать модульные тесты в xUnit&#xa;A2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="370" y="270" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="b3" value="Выполнить тесты и собрать результаты&#xa;A3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="600" y="400" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="b4" value="Оформить краткий отчёт&#xa;A4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fontSize=12;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="830" y="530" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="f12" value="Тестовые сценарии" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="b1" target="b2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f23" value="Проект тестов xUnit" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="b2" target="b3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f34" value="Результаты тестирования" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;" edge="1" parent="1" source="b3" target="b4"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

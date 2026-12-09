@@ -1,0 +1,16 @@
+=== Команды curl для выполнения п. 5.1 и 5.2 (выполнять в cmd при запущенном TestApi) ===
+
+1. Проверка версии curl:
+curl --version
+
+2. Получение списка всех объектов:
+curl http://localhost:5069/anime
+
+3. Сохранение списка объектов в файл result.json:
+curl http://localhost:5069/anime -o result.json
+
+4. Получение JWT-токена авторизации (скопировать значение поля token из ответа):
+curl -X POST "http://localhost:5069/token?username=ispp4112"
+
+5. Добавление новой записи из файла anime.json с флагом --verbose (подставить полученный токен вместо <TOKEN>):
+curl --verbose -X POST http://localhost:5069/anime -H "Content-Type: application/json" -H "Authorization: Bearer <TOKEN>" -d @anime.json

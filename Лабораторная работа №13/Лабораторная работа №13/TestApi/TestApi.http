@@ -1,0 +1,36 @@
+@TestApi_HostAddress = http://localhost:5069
+@token = paste-token-from-login-response
+@animeId = 1
+
+### Получить JWT: скопируйте поле token из ответа в переменную token выше.
+POST {{TestApi_HostAddress}}/token?username=Roman
+Accept: application/json
+
+### Приветствие (требуется JWT).
+GET {{TestApi_HostAddress}}/hello
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Каталог доступен без авторизации.
+GET {{TestApi_HostAddress}}/anime
+Accept: application/json
+
+### Получить запись по ID.
+GET {{TestApi_HostAddress}}/anime/{{animeId}}
+Accept: application/json
+
+### Создать запись. Сервер назначит ID; используйте его для последующих запросов.
+POST {{TestApi_HostAddress}}/anime
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "Fullmetal Alchemist",
+  "genre": "Приключения",
+  "year": 2009,
+  "rating": 9.1
+}
+
+### Удалить запись. Задайте animeId равным ID созданной тестовой записи.
+DELETE {{TestApi_HostAddress}}/anime/{{animeId}}
+Authorization: Bearer {{token}}

@@ -1,0 +1,27 @@
+meta {
+  name: 2. GET /hello (Проверка приветствия)
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:5069/hello
+  body: none
+  auth: none
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJUZXN0QXBpIiwiaXNzIjoiUmV5Um9tIiwiZXhwIjoxNzk2ODM2NzU5LCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiaXNwcDQxMTIiLCJpYXQiOjE3OTY4MzU4NTksIm5iZiI6MTc5NjgzNTg1OX0.NcTYNqMPKgcS_jby5HRp2zrQYm_HGGRxhxF9tkZIfWg
+}
+
+tests {
+  test("HTTP статус ответа равен 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("Приветствие содержит имя пользователя, переданное в /token", function() {
+    const expectedUsername = bru.getEnvVar("username");
+    const bodyText = typeof res.body === "string" ? res.body : JSON.stringify(res.body);
+    expect(bodyText).to.include(expectedUsername);
+  });
+}

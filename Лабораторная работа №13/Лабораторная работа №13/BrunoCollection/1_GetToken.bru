@@ -1,0 +1,32 @@
+meta {
+  name: 1. POST /token (Получить JWT)
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:5069/token?username=ispp4112
+  body: none
+  auth: none
+}
+
+params:query {
+  username: ispp4112
+}
+
+script:post-response {
+  if (res.body && res.body.token) {
+    bru.setEnvVar("token", res.body.token);
+  }
+}
+
+tests {
+  test("HTTP статус ответа равен 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("В ответе присутствует JWT-токен", function() {
+    expect(res.body).to.have.property("token");
+    expect(res.body.token).to.be.a("string").and.not.be.empty;
+  });
+}
